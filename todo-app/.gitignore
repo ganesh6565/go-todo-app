@@ -1,0 +1,11 @@
+# Compiled Go executable
+todo-app.exe
+*.exe
+
+# SQLite Database (we don't want to upload your personal tasks!)
+todos.db
+*.db
+
+# OS generated files
+.DS_Store
+Thumbs.db
